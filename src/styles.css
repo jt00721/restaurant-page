@@ -110,20 +110,13 @@ nav button:hover {
 .hero-left {
     display: flex;
     flex-direction: column;
-    align-items: center;
+    gap: 24px;
 }
 
 .hero-right img {
     border-radius: 16px;
     width: 500px;
     box-shadow: 0 10px 20px rgba(0, 0, 0, .5);
-}
-
-.hero-left-text {
-    display: flex;
-    flex-direction: column;
-    align-items: start;
-    gap: 24px;
 }
 
 .hero hr {
